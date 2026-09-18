@@ -10,6 +10,9 @@
       "ok": true,
       "errors": [],
       "warnings": [
+        "submissions/P-Ethan/jingzhang-new-path/compliance_matrix.json: requirements[8]: source_ids contains standard IDs that belong in standard_ids: MNR-LAND-USE-CLASSIFICATION-GUIDE",
+        "submissions/P-Ethan/jingzhang-new-path/compliance_matrix.json: requirements[9]: source_ids contains standard IDs that belong in standard_ids: MOHURD-URBAN-DESIGN-MEASURES",
+        "submissions/P-Ethan/jingzhang-new-path/compliance_matrix.json: requirements[12]: source_ids contains standard IDs that belong in standard_ids: MOHURD-URBAN-DESIGN-MEASURES",
         "submissions/P-Ethan/jingzhang-new-path/geometry/site_boundary.geojson: uses provisional boundary; do not treat it as an official redline or precise-area basis. Organizer data gaps do not block content scoring; recalculate when official geometry is supplied"
       ],
       "proposal_files": [
@@ -75,7 +78,7 @@
       "ai_package_stages": {
         "submissions/P-Ethan/jingzhang-new-path": "formal"
       },
-      "total_bytes": 27314219,
+      "total_bytes": 27323040,
       "maintainer_bypass": false
     },
     "stderr": ""

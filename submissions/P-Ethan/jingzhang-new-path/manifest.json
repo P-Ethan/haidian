@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "package_id": "jingzhang-new-path",
   "project_id": "centennial-jingzhang-ai-belt",
   "site_package_version": "0.1.0",
@@ -383,7 +383,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "ee21be6506d08319fb574812a97614a656231d9af9558d6c87d6c442e81d6497"
+      "sha256": "4dc8f4ea03630203a832ec3743ba60a82afda21d4fa7cb2d724954e929b84bd5"
     }
   ],
   "validation_claim": {
